@@ -11,13 +11,9 @@ section .data
 section .text
 
 
-%ifidn __OUTPUT_FORMAT__, macho64
-global _imgCvtGrayFloatToInt
-_imgCvtGrayFloatToInt:
-%else
 global imgCvtGrayFloatToInt
 imgCvtGrayFloatToInt:
-%endif
+
 
 ; ---- move arguments into common registers --------------------------
 
