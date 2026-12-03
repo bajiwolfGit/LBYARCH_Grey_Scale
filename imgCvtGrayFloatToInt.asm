@@ -20,17 +20,10 @@ imgCvtGrayFloatToInt:
 %endif
 
 ; ---- move arguments into common registers --------------------------
-%ifidn __OUTPUT_FORMAT__, win64
-    ; Windows x64: height=ecx, width=edx, in=r8, out=r9
-    mov     r10d, ecx
-    mov     r11d, edx
-%else
-    ; System V (Linux/Mac): height=edi, width=esi, in=rdx, out=rcx
-    mov     r10d, edi
-    mov     r11d, esi
-    mov     r8,  rdx
-    mov     r9,  rcx
-%endif
+
+mov     r10d, ecx
+mov     r11d, edx
+
 
 ; ---- total pixel count = height * width ----------------------------
     imul    r10, r11            ; r10 = number of pixels
