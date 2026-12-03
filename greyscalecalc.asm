@@ -7,5 +7,5 @@ global greyscalecalc
 greyscalecalc:
     
     mulss xmm0, [grey]
-    
+    CVTSS2SI eax, xmm0
     ret
