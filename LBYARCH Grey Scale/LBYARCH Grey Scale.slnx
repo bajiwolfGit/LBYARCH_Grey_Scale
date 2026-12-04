@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="LBYARCH Grey Scale/LBYARCH Grey Scale.vcxproj" />
+  <Project Path="LBYARCH Grey Scale/LBYARCH Grey Scale.vcxproj" Id="2f6c18a4-3556-43ca-935e-63f511559d59" />
 </Solution>
